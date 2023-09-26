@@ -1,1 +1,0 @@
-https://github.com/scribe-org/Scribe-iOS
