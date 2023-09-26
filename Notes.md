@@ -1,2 +1,2 @@
-# Notes
-Place for quick notes
+# Random Notes
+# Issue #363
