@@ -8,3 +8,9 @@
 > Easily solvable problems discovered when testing
 
 # Completed Goals:
+
+# Keep Track of:
+* The Y and Z swapped places on Spanish Keyboard on iPad
+> https://github.com/scribe-org/Scribe-iOS/issues/363
+* Menu item to disable accent characters on keyboard letter keys #339 
+> https://github.com/scribe-org/Scribe-iOS/issues/339
