@@ -1,4 +1,4 @@
-Current Goals:
+# Current Goals:
 * setup dev environment on local machines
 > cloned repo and emulator setup
 * gather swift resources and link them on it's own page
@@ -6,3 +6,5 @@ Current Goals:
 * Determining what issues to work on
 > Open bug reports on upstream
 > Easily solvable problems discovered when testing
+
+# Completed Goals:
